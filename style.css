@@ -1,0 +1,220 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height: 100vh;
+    direction: rtl;
+}
+
+/* ===== Pages ===== */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* ===== Login & Register ===== */
+.login-container,
+.register-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.logo {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #2a5298;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+/* ===== Dashboard Layout ===== */
+#dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #1e3c72;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-bottom: 10px;
+    background: #2a5298;
+}
+
+.sidebar button:hover {
+    background: #16325c;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    background: #f5f7fb;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Sections */
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+/* Titles */
+h2 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+}
+
+/* ===== Tables ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table thead {
+    background: #2a5298;
+    color: white;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: center;
+}
+
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* ===== Inputs inside sections ===== */
+.section input {
+    width: 200px;
+    margin-right: 10px;
+}
+
+/* ===== Suppliers List ===== */
+#supplierList {
+    margin-top: 15px;
+    list-style: none;
+}
+
+#supplierList li {
+    background: white;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ===== Notifications ===== */
+#notificationList {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.notification {
+    padding: 10px;
+    margin-bottom: 8px;
+    border-left: 5px solid #2a5298;
+    background: #eef3ff;
+}
+
+/* ===== Reports ===== */
+#reportResult {
+    margin-top: 15px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+
+    #dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .sidebar button {
+        flex: 1;
+        margin: 5px;
+    }
+
+    .section input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
